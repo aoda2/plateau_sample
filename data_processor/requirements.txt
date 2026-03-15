@@ -1,0 +1,5 @@
+numpy
+laspy[lazrs]
+lxml
+pyproj
+scipy

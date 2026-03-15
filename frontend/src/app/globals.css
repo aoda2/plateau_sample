@@ -1,0 +1,27 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0f1e;
+  color: #e8eaf0;
+}
+
+#__next, main {
+  width: 100%;
+  height: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Mapbox ロゴを右下に移動（コントロールパネルと重ならないよう） */
+.mapboxgl-ctrl-bottom-left {
+  left: 250px !important;
+}
